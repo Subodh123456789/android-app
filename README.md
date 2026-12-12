@@ -1,6 +1,6 @@
 # android-app
 
-A minimal native Android starter app written in Kotlin.
+Native Android app written in Kotlin.
 
 ## Open and run
 
